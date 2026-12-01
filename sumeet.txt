@@ -1,3 +1,7 @@
 hi This is first line
 
 hello this is feature-branch
+
+this is changes done by stashed msg
+
+the new feature is added
